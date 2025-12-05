@@ -1,0 +1,18 @@
+id: db521eb5-1100-4f70-b626-a173ecc27831
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    5c660517-5bf8-498b-a777-e399bcd7599c:
+      x: 308.03956478733926
+      y: 93.71859545004948
+dtoType: entity
+name: NewDto
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: name
+description: Dto

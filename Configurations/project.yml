@@ -1,0 +1,9 @@
+id: e3ca8880-a063-4aa8-8c18-7c38bb1a75c4
+name: ProjectContext
+type: c4-project
+description: This is a sample project configuration for C4 model generation.
+children:
+- id: 8580c3e0-f29e-4c96-aa68-bf0882e457d7
+  type: software-system
+- id: 24830c88-3e2c-4e38-b75a-ea1fef8937ed
+  type: person

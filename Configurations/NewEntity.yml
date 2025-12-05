@@ -1,0 +1,24 @@
+id: 2b5b09f8-2795-41ff-9852-8c3d272a044f
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    04f573b9-5f1d-4e8c-9799-8f5c72afe836:
+      x: 137.5
+      y: 67.5
+entityType: domain
+name: NewEntity
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: name
+- type: NewEntityEnum
+  description: New Field
+  isPublic: true
+  enumerable: true
+  name: type
+description: Entity
+associations: []
